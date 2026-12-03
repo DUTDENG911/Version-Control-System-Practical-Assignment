@@ -1,0 +1,7 @@
+Model,Stage,Split Strategy,Number of features,Test accuracy,ROC-AUC,Precision,Recall,F1
+Dense NN (MLP),Baseline,Stratified 80/20,100,0.7198,0.7760,0.8562,0.5876,0.6969
+LSTM (seq_len=5),Baseline,Chronological 80/20,100,0.7125,0.7626,0.8354,0.5902,0.6917
+1D-CNN (seq_len=5),Baseline,Chronological 80/20,100,0.7015,0.7501,0.8191,0.5824,0.6807
+Tuned Dense NN (MLP),Tuned,Stratified 80/20,100,0.7199,0.7792,0.8503,0.5936,0.6991
+Tuned LSTM (seq_len=8 grouped),Tuned,Grouped Contiguous 80/20,100,0.6165,0.5159,0.3814,0.0217,0.0410
+Tuned 1D-CNN (seq_len=8 grouped),Tuned,Grouped Contiguous 80/20,100,0.6196,0.5054,0.3919,0.0100,0.0194
