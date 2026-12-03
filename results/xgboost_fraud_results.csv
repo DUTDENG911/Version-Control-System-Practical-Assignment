@@ -1,0 +1,4 @@
+Model,Features,Number of features,Training accuracy,Test accuracy,Precision,Recall,F1
+XGBoost,All features,164,0.8853,0.8748,0.1371,0.8621,0.2365
+XGBoost,SelectPercentile,82,0.8628,0.8543,0.1251,0.9138,0.22
+XGBoost,SelectFromModel,82,0.8964,0.8828,0.1439,0.851,0.2461
