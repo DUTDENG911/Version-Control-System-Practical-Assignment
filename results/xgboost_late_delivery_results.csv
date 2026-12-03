@@ -1,0 +1,4 @@
+Model,Features,Number of features,Training accuracy,Test accuracy,Precision,Recall,F1,ROC-AUC
+XGBoost,All features,164,0.7311,0.7134,0.8505,0.5792,0.6891,0.8032
+XGBoost,SelectPercentile,82,0.7137,0.7006,0.8412,0.5597,0.6722,0.7615
+XGBoost,SelectFromModel,82,0.7377,0.7147,0.8486,0.584,0.6918,0.8076
